@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Roboto:wght@300;400;500&display=swap');
+
+body{
+    background:#e5e5e5;
+    font-family:'Roboto', sans-serif;
+    margin:0;
+    padding:30px 0;
+}
+
+.container-fluid{
+    max-width:1200px;
+    margin:auto;
+    background:#fff;
+    padding:15px;
+}
+
+hr{
+    margin:8px 0;
+    border:0;
+    border-top:2px solid #ddd;
+}
+
+/* Cabeçalho */
+h1{
+    font-family:'Merriweather', serif;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    text-align:center;
+    margin:0;
+}
+
+h2{
+    font-family:'Merriweather', serif;
+    font-weight:700;
+}
+
+h4{
+    font-family:'Merriweather', serif;
+    line-height:1.5;
+    font-weight:700;
+}
+
+h6{
+    text-align:justify;
+    line-height:1.6;
+    color:#444;
+}
+
+/* Imagens */
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    border-radius:6px;
+    transition:.3s;
+}
+
+img:hover{
+    transform:scale(1.02);
+}
+
+/* Destaque principal */
+.container-fluid:nth-of-type(3){
+    padding-top:20px;
+    padding-bottom:20px;
+}
+
+.container-fluid:nth-of-type(3) img{
+    height:450px;
+    object-fit:cover;
+}
+
+/* Efeito de jornal */
+.col-4,
+.col-6,
+.col-8{
+    padding:10px;
+}
+
+/* Título principal */
+.col-8 h1{
+    font-size:4rem;
+    border-top:5px solid #000;
+    border-bottom:5px solid #000;
+    padding:10px 0;
+}
+
+/* Blocos */
+.row{
+    margin-bottom:15px;
+}
+
+.col-4{
+    border-left:1px solid #ddd;
+}
+
+/* Primeira letra gigante */
+.col-6 h6::first-letter,
+.col-4 h6::first-letter{
+    font-size:2rem;
+    font-weight:bold;
+    float:left;
+    line-height:1;
+    margin-right:4px;
+}
+
+/* Sombra da página */
+.container-fluid{
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
